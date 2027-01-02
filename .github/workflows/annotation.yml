@@ -4,9 +4,8 @@ jobs:
   annotate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
       - name: Annotate a file
         run: |
-            echo "::error:: This is an error annotation"
-            echo "::warning:: This is a warning annotation"
-            echo "::notice:: This is a notice annotation"
+          - echo "::error:: This is an error annotation"
+          - echo "::warning:: This is a warning annotation"
+          - echo "::notice:: This is a notice annotation"

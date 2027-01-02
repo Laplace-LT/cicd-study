@@ -1,0 +1,15 @@
+name: Parallel jobs
+on: push
+jobs:
+  first:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 3 && echo "First job finished"
+  second:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 3 && echo "Second job finished"
+  third:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 3 && echo "Third job finished"
