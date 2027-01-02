@@ -1,10 +1,14 @@
 name: Parallel jobs
 on: push
+defaults:
+  run:
+    shell: bash
 jobs:
   first:
     runs-on: ubuntu-latest
+    timeout-minutes: 1
     steps:
-      - run: sleep 3 && echo "First job finished"
+      - run: sleep 10 && echo "First job finished"
   second:
     runs-on: ubuntu-latest
     steps:
