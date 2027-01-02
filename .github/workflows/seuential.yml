@@ -20,6 +20,11 @@ jobs:
       - run: echo "Step 1-2"
   step2:
     runs-on: ubuntu-latest
-    needs: [step1-1, step1-2]
+    needs: step1
     steps:
       - run: echo "Step 2"
+  step3:
+    runs-on: ubuntu-latest
+    needs: [step1-1, step1-2, step2]
+    steps:
+      - run: echo "Step 3"
